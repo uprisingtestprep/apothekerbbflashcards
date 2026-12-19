@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "amg",
+  "front": "Was ist ein Funktionsarzneimittel?",
+  "back": "Ein Stoff, der pharmakologisch, immunologisch oder metabolisch wirkt, um Körperfunktionen zu beeinflussen oder eine Diagnose zu stellen, auch ohne Heilversprechen."
+ },
+ {
+  "domain": "amg",
+  "front": "Wer ist pharmazeutischer Unternehmer?",
+  "back": "Wer ein Arzneimittel unter seinem Namen in den Verkehr bringt, auch wenn er nicht selbst herstellt."
+ },
+ {
+  "domain": "amg",
+  "front": "Welche Arzneimittel müssen zentral über die EMA zugelassen werden?",
+  "back": "Biotechnologisch hergestellte Arzneimittel sowie bestimmte Indikationen wie Krebs, Diabetes, HIV, neurodegenerative Leiden und seltene Leiden."
+ },
+ {
+  "domain": "amg",
+  "front": "Wie lange gilt die erste Zulassung, und was folgt danach?",
+  "back": "Fünf Jahre. Nach der ersten Verlängerung gilt sie unbefristet, außer die Behörde verlangt eine weitere Verlängerung aus Sicherheitsgründen."
+ },
+ {
+  "domain": "amg",
+  "front": "Wie lange sind Unterlagen- und Marktschutz für Referenzarzneimittel in der EU?",
+  "back": "Acht Jahre Datenschutz plus zwei Jahre Marktschutz, insgesamt zehn Jahre, mit möglichem Zusatzjahr bei neuem Nutzen."
+ },
+ {
+  "domain": "amg",
+  "front": "Wie lange dauert die Marktexklusivität von Orphan Drugs?",
+  "back": "Zehn Jahre, bei pädiatrischem Prüfkonzept verlängerbar um zwei Jahre."
+ },
+ {
+  "domain": "amg",
+  "front": "Welche Module hat das CTD-Dossier?",
+  "back": "Modul 1 Verwaltung, 2 Zusammenfassungen, 3 Qualität, 4 nichtklinische Berichte, 5 klinische Berichte."
+ },
+ {
+  "domain": "amg",
+  "front": "Welche Nachweise braucht ein Generikum für die Zulassung?",
+  "back": "Gleiche Wirkstoffzusammensetzung und Bioäquivalenz zum Referenzarzneimittel; eigene klinische Wirksamkeitsstudien entfallen."
+ },
+ {
+  "domain": "amg",
+  "front": "Was regelt § 21 AMG?",
+  "back": "Die Zulassungspflicht für Fertigarzneimittel, mit Ausnahmen wie Rezeptur und Defektur bis 100 abgabefertige Packungen pro Tag."
+ },
+ {
+  "domain": "amg",
+  "front": "Was ist der Unterschied zwischen Rezeptur und Defektur?",
+  "back": "Rezeptur ist die Einzelanfertigung auf Verschreibung oder Anforderung, Defektur die Herstellung im Voraus bis zu 100 Packungen pro Tag zur Abgabe in der eigenen Apotheke."
+ },
+ {
+  "domain": "amg",
+  "front": "Was bedeutet Apothekenpflicht nach § 43 AMG?",
+  "back": "Arzneimittel dürfen für Endverbraucher nur in Apotheken in den Verkehr gebracht werden, sofern sie nicht freiverkäuflich sind."
+ },
+ {
+  "domain": "amg",
+  "front": "Was gilt für Selbstbedienung bei Arzneimitteln?",
+  "back": "Apothekenpflichtige Arzneimittel dürfen nicht in Selbstbedienung abgegeben werden, freiverkäufliche dürfen in die Freiwahl."
+ },
+ {
+  "domain": "amg",
+  "front": "Wo stehen die verschreibungspflichtigen Stoffe?",
+  "back": "In Anlage 1 der Arzneimittelverschreibungsverordnung (AMVV), Grundlage ist § 48 AMG."
+ },
+ {
+  "domain": "amg",
+  "front": "Unter welchen Bedingungen ist die Abgabe ohne Verschreibung im Notfall möglich?",
+  "back": "Bei dringendem Bedarf und fehlender ärztlicher Erreichbarkeit, kleinste Packung, Dokumentation, nachträgliche Verschreibung."
+ },
+ {
+  "domain": "amg",
+  "front": "Wer braucht keine Herstellungserlaubnis?",
+  "back": "Apotheken, die im Rahmen des üblichen Apothekenbetriebs herstellen (§ 13 Abs. 2 AMG)."
+ },
+ {
+  "domain": "amg",
+  "front": "Wer gibt Chargen im Herstellungsbetrieb frei?",
+  "back": "Die Sachkundige Person nach §§ 14 und 15 AMG."
+ },
+ {
+  "domain": "amg",
+  "front": "Was macht der Stufenplanbeauftragte?",
+  "back": "Er sammelt, bewertet und koordiniert Meldungen über Arzneimittelrisiken (§ 63a AMG)."
+ },
+ {
+  "domain": "amg",
+  "front": "Was macht der Informationsbeauftragte?",
+  "back": "Er stellt sicher, dass Kennzeichnung, Packungsbeilage und Fachinformation mit den Zulassungsunterlagen übereinstimmen (§ 74a AMG)."
+ },
+ {
+  "domain": "amg",
+  "front": "Was ist eine Charge?",
+  "back": "Die in einem einheitlichen Herstellungsgang erzeugte Menge eines Arzneimittels."
+ },
+ {
+  "domain": "amg",
+  "front": "Wie wird das Verwendbarkeitsdatum angegeben und wann endet es?",
+  "back": "Mit Monat und Jahr, es gilt bis zum letzten Tag des angegebenen Monats."
+ },
+ {
+  "domain": "amg",
+  "front": "An wen richtet sich die Fachinformation, an wen die Packungsbeilage?",
+  "back": "Fachinformation an Heilberufe (§ 11a AMG), Packungsbeilage an Patienten (§ 11 AMG)."
+ },
+ {
+  "domain": "amg",
+  "front": "Was prüft securPharm bei der Abgabe?",
+  "back": "Die Echtheit der Seriennummer im 2D-Code, danach wird die Pack-ID ausgebucht; bei Alarm wird die Packung zurückgehalten."
+ },
+ {
+  "domain": "amg",
+  "front": "Was ist die AMK?",
+  "back": "Die Arzneimittelkommission der Deutschen Apotheker, Meldestelle für Nebenwirkungen und Qualitätsmängel."
+ },
+ {
+  "domain": "amg",
+  "front": "Wie funktioniert die Gefährdungshaftung nach § 84 AMG?",
+  "back": "Der pharmazeutische Unternehmer haftet unabhängig von Verschulden, wenn schädliche Wirkungen über ein vertretbares Maß hinausgehen."
+ },
+ {
+  "domain": "amg",
+  "front": "Was verlangt § 94 AMG vom pharmazeutischen Unternehmer?",
+  "back": "Eine Deckungsvorsorge, etwa Haftpflichtversicherung oder Freistellungs- oder Gewährleistungsverpflichtung."
+ },
+ {
+  "domain": "amg",
+  "front": "Was geschieht in den Phasen I bis IV der klinischen Prüfung?",
+  "back": "I Verträglichkeit und PK, meist gesunde Freiwillige; II Dosisfindung und erste Wirksamkeit; III Wirksamkeit im Vergleich; IV Beobachtung nach der Zulassung."
+ },
+ {
+  "domain": "amg",
+  "front": "Welche Voraussetzungen hat eine klinische Prüfung?",
+  "back": "Genehmigung und positive Ethikbewertung nach der Verordnung (EU) Nr. 536/2014, informierte Einwilligung und Probandenversicherung."
+ },
+ {
+  "domain": "amg",
+  "front": "Für welche Arzneimittel gilt die staatliche Chargenprüfung?",
+  "back": "Für Sera, Impfstoffe, Blutzubereitungen und Allergene, durchgeführt vom Paul-Ehrlich-Institut."
+ },
+ {
+  "domain": "amg",
+  "front": "Welche Behörden sind zuständig: BfArM, PEI, BVL?",
+  "back": "BfArM für chemisch definierte Humanarzneimittel und Betäubungsmittel, PEI für Impfstoffe und Blutprodukte, BVL für Tierarzneimittel."
+ },
+ {
+  "domain": "amg",
+  "front": "Welche Aufgabe hat das Arzneibuch?",
+  "back": "Es enthält die anerkannten pharmazeutischen Regeln zu Qualität, Prüfung, Lagerung und Bezeichnung (§ 55 AMG), das Europäische Arzneibuch mit nationalen Ergänzungen."
+ },
+ {
+  "domain": "amg",
+  "front": "Was gilt bei Zweifel zwischen Arzneimittel und anderem Produkt?",
+  "back": "Das Erzeugnis wird als Arzneimittel eingestuft (§ 2 Abs. 3a AMG)."
+ },
+ {
+  "domain": "amg",
+  "front": "Wie lange hat ein Unternehmen Zeit, schwerwiegende Nebenwirkungen zu melden?",
+  "back": "15 Tage für schwerwiegende, 90 Tage für nicht schwerwiegende Verdachtsfälle."
+ },
+ {
+  "domain": "amg",
+  "front": "Was bedeutet das umgekehrte schwarze Dreieck?",
+  "back": "Zusätzliche Überwachung des Arzneimittels, Verdachtsfälle sollen besonders konsequent gemeldet werden."
+ },
+ {
+  "domain": "amg",
+  "front": "Was darf mit einem abgelaufenen Arzneimittel geschehen?",
+  "back": "Es darf nicht mehr in den Verkehr gebracht werden, auch nicht kostenlos; getrennt lagern und entsorgen (§ 8 AMG)."
+ },
+ {
+  "domain": "amg",
+  "front": "Was regelt die AMWHV?",
+  "back": "Die Gute Herstellungspraxis (GMP) für Arzneimittel- und Wirkstoffhersteller und Großhandel."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Wie viele Filialapotheken darf ein Apotheker neben der Hauptapotheke führen?",
+  "back": "Bis zu drei Filialen (Mehrbesitz nach ApoG)."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Fremdbesitzverbot",
+  "back": "Nur approbierte Apotheker dürfen Inhaber einer öffentlichen Apotheke sein. Kapitalgesellschaften sind als Inhaber ausgeschlossen."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Zulässige Gesellschaftsformen für Apothekeninhaber",
+  "back": "GbR und OHG, deren Gesellschafter alle Apotheker mit Erlaubnis sind."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Wo dürfen Filialen eines Verbundes liegen?",
+  "back": "Im selben oder in einander benachbarten Kreisen oder kreisfreien Städten wie die Hauptapotheke."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Wer leitet eine Filialapotheke?",
+  "back": "Ein approbierter Apotheker in eigener Verantwortung, der nicht der Leiter der Hauptapotheke ist."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was verlangt § 7 ApoG vom Inhaber?",
+  "back": "Er muss die Apotheke persönlich in eigener Verantwortung leiten."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Welche Absprachen verbietet § 11 ApoG?",
+  "back": "Absprachen zwischen Apothekern und Ärzten über die Zuweisung von Verschreibungen."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was braucht eine Apotheke für den Versandhandel?",
+  "back": "Zusätzlich zur Betriebserlaubnis eine Erlaubnis nach § 11a ApoG."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Versandfrist nach ApBetrO",
+  "back": "Der Versand erfolgt innerhalb von zwei Werktagen nach Bestelleingang, wenn das Arzneimittel vorrätig ist."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Mindestgesamtfläche der Betriebsräume",
+  "back": "110 Quadratmeter."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Mindestfläche der Offizin",
+  "back": "30 Quadratmeter."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Wie lange muss der durchschnittliche Arzneimittelvorrat reichen?",
+  "back": "Für den durchschnittlichen Bedarf einer Woche."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was regelt § 2a ApBetrO?",
+  "back": "Das Qualitätsmanagementsystem, das der Apothekenleiter einrichten und betreiben muss."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was prüft die Plausibilitätsprüfung bei der Rezeptur?",
+  "back": "Dosierung, Applikation, Art und Menge der Bestandteile und Haltbarkeit. Sie ist vom Apotheker zu verantworten und zu dokumentieren."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Rezeptur oder Defektur: Einzelanfertigung für einen Patienten?",
+  "back": "Rezeptur. Die Defektur ist die Herstellung im Voraus."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Defekturgrenze",
+  "back": "Bis zu 100 abgabefertige Packungen pro Tag. Darüber ist eine Herstellungserlaubnis nötig."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was gehört zur Dokumentation einer Rezeptur?",
+  "back": "Herstellungsanweisung und Herstellungsprotokoll mit Datum, Person, Chargen und Einwaagen."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was ist bei jedem Ausgangsstoff in der Apotheke zu prüfen?",
+  "back": "Die Identität jeder Charge. Ein Prüfzertifikat kann nur weitere Prüfungen ersetzen."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Lagertemperatur im Kühlschrank",
+  "back": "2 bis 8 Grad Celsius, mit dokumentierter Überwachung."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Umgang mit verfallenen Arzneimitteln",
+  "back": "Kennzeichnen, getrennt lagern und ordnungsgemäß entsorgen."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Selbstbedienung und apothekenpflichtige Arzneimittel",
+  "back": "Sie ist nach der ApBetrO verboten. Die Ware muss für Kunden unzugänglich sein."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Verdacht auf einen Irrtum auf dem Rezept",
+  "back": "Rücksprache mit dem Arzt, Klärung dokumentieren, danach abgeben (§ 17 ApBetrO)."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Verdacht auf Missbrauch bei der Abgabe",
+  "back": "Die Abgabe ist zu verweigern."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was geschieht mit der Erlaubnis beim Tod des Inhabers?",
+  "back": "Sie erlischt. Die Erben dürfen für begrenzte Zeit durch einen Apotheker als Verwalter weiterbetreiben."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Ist die Betriebserlaubnis übertragbar?",
+  "back": "Nein, sie ist personenbezogen. Ein Käufer braucht eine eigene Erlaubnis."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Gibt es eine Bedarfsprüfung für Apotheken?",
+  "back": "Nein. Die Niederlassung ist frei, die Erlaubnis wird bei erfüllten Voraussetzungen erteilt."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Wann erlischt die Erlaubnis, wenn die Apotheke nicht eröffnet wird?",
+  "back": "Wenn sie nicht innerhalb eines Jahres nach Erteilung eröffnet wird."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was regelt § 12a ApoG?",
+  "back": "Die Heimversorgung. Nötig ist ein schriftlicher, genehmigter Vertrag mit dem Heimträger."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was regelt § 14 ApoG?",
+  "back": "Die Krankenhausapotheke, die unter apothekerlicher Leitung das Krankenhaus oder Häuser mit Versorgungsvertrag beliefert."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Wofür dient eine Zweigapotheke?",
+  "back": "Zur Versorgung in Gebieten ohne Apotheke, mit Zulassung durch die Behörde (§ 16 ApoG)."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was sind apothekenübliche Waren?",
+  "back": "Waren mit Bezug zu Gesundheit und Pflege, etwa Medizinprodukte und Körperpflegemittel."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Beratungspflicht nach § 20 ApBetrO",
+  "back": "Information und Beratung sind zu gewährleisten, soweit sie für die ordnungsgemäße Anwendung nötig sind."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Beratung bei Botendienst und Versand",
+  "back": "Sie muss durch pharmazeutisches Personal sichergestellt sein, auch per Telefon."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Verhalten bei Chargenrückruf",
+  "back": "Betroffene Packungen unverzüglich aussondern, getrennt lagern und dokumentieren."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Wer darf Rezepturen herstellen?",
+  "back": "Pharmazeutisches Personal unter Aufsicht und Verantwortung eines Apothekers."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Wie sind Standgefäße zu kennzeichnen?",
+  "back": "Mit Stoffname, Chargenbezeichnung und Verfalldatum oder Nachprüfdatum."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Wer erteilt die Betriebserlaubnis?",
+  "back": "Die zuständige Landesbehörde, nicht die Apothekerkammer."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Gründe für Rücknahme oder Widerruf der Erlaubnis",
+  "back": "Unter anderem fehlende Zuverlässigkeit oder dauerhafte Mängel nach der Revision."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Was wird beim Fälschungsschutz verifiziert?",
+  "back": "Die Echtheit des individuellen Erkennungsmerkmals und der Erstöffnungsschutz."
+ },
+ {
+  "domain": "apog_apobetro",
+  "front": "Welches Arzneibuch gilt als Grundlage der Qualitätsprüfung in der Apotheke?",
+  "back": "Das Europäische Arzneibuch (Ph. Eur.) in der geltenden Fassung mit seinen Nachträgen."
+ },
+ {
+  "domain": "btm",
+  "front": "Was regelt das BtMG im Kern?",
+  "back": "Den Umgang mit Betäubungsmitteln: Erlaubnispflicht für Herstellung, Handel, Abgabe und Besitz, Einteilung in die Anlagen I bis III sowie Strafvorschriften."
+ },
+ {
+  "domain": "btm",
+  "front": "Was enthält die Anlage I des BtMG?",
+  "back": "Nicht verkehrsfähige Betäubungsmittel ohne anerkannten medizinischen Nutzen, zum Beispiel LSD. Ausnahmen gibt es nur mit behördlicher Erlaubnis zu wissenschaftlichen Zwecken."
+ },
+ {
+  "domain": "btm",
+  "front": "Was enthält die Anlage II des BtMG?",
+  "back": "Verkehrsfähige, aber nicht verschreibungsfähige Betäubungsmittel, zum Beispiel Stoffe, die als Ausgangsstoffe in der Herstellung dienen."
+ },
+ {
+  "domain": "btm",
+  "front": "Was enthält die Anlage III des BtMG?",
+  "back": "Verkehrsfähige und verschreibungsfähige Betäubungsmittel wie Morphin, Fentanyl, Methadon, Oxycodon und Methylphenidat."
+ },
+ {
+  "domain": "btm",
+  "front": "Welche Rechtsverordnung regelt Verschreibung und Nachweisführung?",
+  "back": "Die Betäubungsmittel-Verschreibungsverordnung (BtMVV), sie regelt Verschreiben, Abgabe, Substitution und Nachweisführung."
+ },
+ {
+  "domain": "btm",
+  "front": "Wer darf Betäubungsmittel verschreiben?",
+  "back": "Ärzte, Zahnärzte und Tierärzte, jeweils nur in ihrem Fachgebiet. Hebammen, Heilpraktiker und Apotheker dürfen nicht verschreiben."
+ },
+ {
+  "domain": "btm",
+  "front": "Aus wie vielen Teilen besteht das BtM-Rezept?",
+  "back": "Aus drei Teilen. Teil I und II gehen an die Apotheke, Teil III bleibt als Beleg bei der verschreibenden Praxis."
+ },
+ {
+  "domain": "btm",
+  "front": "Wie lange ist ein BtM-Rezept gültig?",
+  "back": "Am Ausstellungstag und in den folgenden sieben Tagen, danach darf nicht mehr beliefert werden."
+ },
+ {
+  "domain": "btm",
+  "front": "Wie lange bewahrt die Apotheke BtM-Belege auf?",
+  "back": "Drei Jahre, das gilt für Rezeptteile, Anforderungsscheine und Karteikarten, gerechnet ab der letzten Eintragung."
+ },
+ {
+  "domain": "btm",
+  "front": "Welche Pflichtangaben stehen auf dem BtM-Rezept?",
+  "back": "Patientendaten, Datum, Arzneimittelbezeichnung, Menge, Gebrauchsanweisung mit Einzel- und Tagesgabe, Arztangaben und Unterschrift."
+ },
+ {
+  "domain": "btm",
+  "front": "Wie viele verschiedene BtM darf ein Arzt regulär in 30 Tagen verschreiben?",
+  "back": "Bis zu zwei verschiedene Betäubungsmittel je Patient und 30 Tage, jeweils im Rahmen der Höchstmenge."
+ },
+ {
+  "domain": "btm",
+  "front": "Wofür steht die Kennzeichnung A auf dem BtM-Rezept?",
+  "back": "Für die ärztlich begründete Überschreitung der Höchstmenge im Ausnahmefall."
+ },
+ {
+  "domain": "btm",
+  "front": "Wofür steht die Kennzeichnung N auf dem BtM-Rezept?",
+  "back": "Für das nachgereichte BtM-Rezept zu einer Notfall-Verschreibung, die der Arzt nachträglich ausstellt."
+ },
+ {
+  "domain": "btm",
+  "front": "Wofür steht die Kennzeichnung S auf dem BtM-Rezept?",
+  "back": "Für die Substitutionsverschreibung zur Behandlung Opioidabhängiger."
+ },
+ {
+  "domain": "btm",
+  "front": "Was ist eine Notfall-Verschreibung?",
+  "back": "Eine ärztliche Verschreibung ohne BtM-Rezept in dringenden Fällen, auf der die Apotheke beliefern darf. Das ordnungsgemäße Rezept ist unverzüglich nachzureichen."
+ },
+ {
+  "domain": "btm",
+  "front": "Welche Höchstmenge gilt für Morphin je 30 Tage?",
+  "back": "24.000 mg Morphin, bezogen auf den Wirkstoff."
+ },
+ {
+  "domain": "btm",
+  "front": "Welche Höchstmenge gilt für Fentanyl je 30 Tage?",
+  "back": "1.000 mg Fentanyl, bezogen auf den Wirkstoff."
+ },
+ {
+  "domain": "btm",
+  "front": "Welche Höchstmenge gilt für Oxycodon je 30 Tage?",
+  "back": "15.000 mg Oxycodon, bezogen auf den Wirkstoff."
+ },
+ {
+  "domain": "btm",
+  "front": "Wie lange darf Take-Home bei Substitution regelmäßig verordnet werden?",
+  "back": "Bis zu sieben Tage, im begründeten Einzelfall bis zu 30 Tage."
+ },
+ {
+  "domain": "btm",
+  "front": "Was versteht man unter Sichtbezug?",
+  "back": "Die Einnahme des Substitutionsmittels unter Aufsicht von Arzt oder Apotheker, etwa in der Apotheke."
+ },
+ {
+  "domain": "btm",
+  "front": "Wie wird Diamorphin bei Substitution angewendet?",
+  "back": "Nur in Einrichtungen mit Erlaubnis der zuständigen Landesbehörde und unter Aufsicht, nicht zur Mitgabe nach Hause."
+ },
+ {
+  "domain": "btm",
+  "front": "Wie müssen Betäubungsmittel gelagert werden?",
+  "back": "Verschlossen in einem Wertschutzschrank, geschützt gegen unbefugte Wegnahme, zum Beispiel Widerstandsgrad 0 nach DIN EN 1143-1."
+ },
+ {
+  "domain": "btm",
+  "front": "Wie wird der Bestand der Betäubungsmittel nachgewiesen?",
+  "back": "Mit Karteikarte oder Betäubungsmittelbuch, in dem jeder Zu- und Abgang je Stoff unverzüglich eingetragen wird."
+ },
+ {
+  "domain": "btm",
+  "front": "Wie oft ist eine Bestandsprüfung nötig?",
+  "back": "Mindestens einmal im Jahr, dabei wird der Soll- mit dem Ist-Bestand verglichen."
+ },
+ {
+  "domain": "btm",
+  "front": "Was ist bei einem unklaren Fehlbestand zu tun?",
+  "back": "Die zuständige Behörde unverzüglich benachrichtigen, bei Verdacht auf Diebstahl zusätzlich die Polizei."
+ },
+ {
+  "domain": "btm",
+  "front": "Wie werden Betäubungsmittel vernichtet?",
+  "back": "So, dass keine Wiedergewinnung möglich ist, in Gegenwart von zwei Zeugen und mit Niederschrift."
+ },
+ {
+  "domain": "btm",
+  "front": "Womit bestellt die Apotheke Betäubungsmittel?",
+  "back": "Mit dem dreiteiligen BtM-Anforderungsschein, der von der Bundesopiumstelle ausgegeben wird. Teil III bleibt beim Besteller."
+ },
+ {
+  "domain": "btm",
+  "front": "Darf ein Pflegeheim Betäubungsmittel bevorraten?",
+  "back": "Nein, Bewohner erhalten Betäubungsmittel individuell auf eigenem BtM-Rezept. Ein Notfallvorrat ist nur für Hospize und Palliativeinrichtungen vorgesehen."
+ },
+ {
+  "domain": "btm",
+  "front": "Ist Tramadol ein Betäubungsmittel?",
+  "back": "Nein, Tramadol ist verschreibungspflichtig, aber kein Betäubungsmittel im Sinne des BtMG."
+ },
+ {
+  "domain": "btm",
+  "front": "Wer gibt BtM-Rezepte und Anforderungsscheine aus?",
+  "back": "Die Bundesopiumstelle im Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "AMVV",
+  "back": "Arzneimittelverschreibungsverordnung: legt fest, welche Stoffe verschreibungspflichtig sind und wie verschrieben wird."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Rechtsgrundlage der Verschreibungspflicht",
+  "back": "§ 48 AMG ermächtigt zur Rechtsverordnung. Die Liste steht in Anlage 1 der AMVV."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "T-Rezept",
+  "back": "Amtliches Formblatt für Thalidomid, Lenalidomid und Pomalidomid, § 3a AMVV."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Höchstmengen auf dem T-Rezept",
+  "back": "Vier Wochen für Frauen im gebärfähigen Alter, zwölf Wochen für andere Patienten."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Gültigkeit des T-Rezepts",
+  "back": "Sechs Tage ab Ausstellung."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Gültigkeit des BtM-Rezepts",
+  "back": "Sieben Tage ab Ausstellung."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Gültigkeit des GKV-Rezepts",
+  "back": "28 Tage ab Ausstellung nach dem Rahmenvertrag."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Dj auf dem Rezept",
+  "back": "Verweis auf eine schriftliche Dosierungsanweisung, wenn die Dosierung nicht auf dem Rezept steht."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Pflichtangaben auf der Verschreibung",
+  "back": "Arzt mit Berufsbezeichnung, Anschrift, Telefon, Datum, Patient mit Namen und Geburtsdatum, Arzneimittel, Menge, Gebrauchsanweisung, Unterschrift."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Dringender Fall § 4 AMVV",
+  "back": "Abgabe ohne Verschreibung, wenn der Arzt nicht erreichbar ist: kleinste Packung, Dokumentation, Verschreibung wird nachgereicht."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Muster 16",
+  "back": "Kassenrezept in Rosa mit drei Verordnungszeilen."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Privatrezept",
+  "back": "Blaues Rezept für Privatversicherte oder Selbstzahler."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Grünes Rezept",
+  "back": "Empfehlung für OTC-Arzneimittel, kein Erstattungsanspruch, keine Verschreibung."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "BtM-Rezept",
+  "back": "Gelbes, dreiteiliges Formblatt, geregelt in der BtMVV."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "E-Rezept-Token",
+  "back": "Zugangscode zum Abruf der Verordnung beim Fachdienst, auch als Papierausdruck."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Papierverordnungen trotz E-Rezept",
+  "back": "BtM-Rezepte und T-Rezepte bleiben auf Papier."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Paracetamol rezeptfrei",
+  "back": "Packungen bis höchstens 10 g Paracetamol."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Ibuprofen rezeptfrei",
+  "back": "Bis 400 mg Einzeldosis und 1200 mg Tagesgesamtdosis."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Orlistat",
+  "back": "60 mg rezeptfrei, 120 mg verschreibungspflichtig."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Notfallkontrazeption",
+  "back": "Levonorgestrel und Ulipristalacetat sind seit 2015 rezeptfrei."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Sachverständigenausschuss für Verschreibungspflicht",
+  "back": "Ist beim BfArM angesiedelt und berät das Bundesministerium für Gesundheit zu Änderungen der Verschreibungspflicht."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Zahnarzt und Rx",
+  "back": "Verschreibungsbefugnis nur im Rahmen der zahnärztlichen Behandlung."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Heilpraktiker und Rx",
+  "back": "Dürfen keine verschreibungspflichtigen Arzneimittel verschreiben."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Medizinalcannabis",
+  "back": "Seit 1. April 2024 kein Betäubungsmittel mehr, verschreibungspflichtig nach dem Medizinal-Cannabisgesetz."
+ },
+ {
+  "domain": "amvv_verschreibung",
+  "front": "Verweigerung der Abgabe",
+  "back": "Bei begründetem Verdacht auf Missbrauch darf und muss die Apotheke die Abgabe verweigern."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Festzuschlag",
+  "back": "Fester Betrag je Rx-Packung, den die Apotheke nach der AMPreisV zusätzlich zum Prozentzuschlag erhält."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Prozentualer Zuschlag der Apotheke",
+  "back": "Beträgt 3 Prozent auf den Apothekeneinkaufspreis bei Rx-Fertigarzneimitteln und steigt mit dem Preis."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Gesetzliche Zuzahlung",
+  "back": "10 Prozent des Preises, mindestens 5 EUR, höchstens 10 EUR, nicht mehr als der Preis des Mittels."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Belastungsgrenze",
+  "back": "2 Prozent der Bruttoeinnahmen im Jahr, bei schwerwiegend chronisch Kranken 1 Prozent, danach Befreiung."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Festbetrag",
+  "back": "Höchstbetrag der Erstattung für eine Arzneimittelgruppe. Der Versicherte trägt Mehrkosten darüber selbst."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Wer bildet Festbetragsgruppen, wer setzt Beträge?",
+  "back": "Der G-BA bildet die Gruppen, der GKV-Spitzenverband setzt die Festbeträge fest."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Festbetragsstufen 1 bis 3",
+  "back": "Stufe 1 gleiche Wirkstoffe, Stufe 2 vergleichbare, besonders chemisch verwandte Wirkstoffe, Stufe 3 vergleichbare Wirkung."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Zuzahlungsfreistellung",
+  "back": "Möglich, wenn der Preis mindestens 30 Prozent unter dem Festbetrag liegt."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Rabattvertrag",
+  "back": "Vertrag zwischen Krankenkasse und Hersteller nach § 130a Abs. 8 SGB V über einen Preisnachlass."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Rahmenvertrag nach § 129 SGB V",
+  "back": "Regelt Abgabe und Abrechnung zwischen GKV-Spitzenverband und Deutschem Apothekerverband."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Aut idem",
+  "back": "Austausch eines verordneten Arzneimittels gegen ein wirkstoffgleiches durch die Apotheke."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Aut-idem-Kreuz",
+  "back": "Der Arzt schließt damit den Austausch aus, das verordnete Präparat muss abgegeben werden."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Aut simile",
+  "back": "Austausch gegen ein ähnliches, nicht identisches Arzneimittel. In der GKV-Abgabe in der Regel nicht vorgesehen."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Lieferproblem bei Rabattarzneimittel",
+  "back": "Abgabe eines der vier preisgünstigsten lieferbaren Mittel, mit Sonderkennzeichen dokumentiert."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Pharmazeutische Bedenken",
+  "back": "Konkreter, begründeter Einzelfall, der eine Abweichung vom Rabattvertrag erlaubt und dokumentiert wird."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Retaxation",
+  "back": "Nachträgliche Kürzung oder Absetzung der Vergütung durch die Kasse wegen Abrechnungsmängeln."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Apothekenabschlag",
+  "back": "Fester Betrag je Rx-Fertigarzneimittel, den die Apotheke der Krankenkasse nach § 130 SGB V gewährt."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Herstellerabschlag",
+  "back": "Gesetzlicher Rabatt des Herstellers an die Krankenkasse nach § 130a SGB V."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Erstattungsbetrag",
+  "back": "Nach der Nutzenbewertung verhandelter Preis, gilt seit der Reform ab dem siebten Monat."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Hilfstaxe",
+  "back": "Preisvereinbarung für Ausgangsstoffe und parenterale Zubereitungen bei der Kassenabrechnung."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Normgrößen N1, N2, N3",
+  "back": "N1 für 10 Tage, N2 für 30 Tage, N3 für 100 Tage Behandlungsdauer."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Gültigkeit GKV-Rezept",
+  "back": "28 Tage ab Ausstellungsdatum nach dem Rahmenvertrag."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Entlassrezept",
+  "back": "Gilt drei Werktage, für kleine Mengen, ausgestellt im Entlassmanagement."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "OTC zu Lasten der GKV",
+  "back": "Ausnahmsweise bei Kindern bis 12, Jugendlichen mit Entwicklungsstörung und nach der Ausnahmeliste."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Lifestyle-Arzneimittel",
+  "back": "Von der GKV ausgeschlossen, zum Beispiel bei erektiler Dysfunktion, Haarausfall oder Raucherentwöhnung."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Medikationsplan",
+  "back": "Anspruch ab drei gleichzeitig angewendeten verordneten Arzneimitteln nach § 31a SGB V."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Pharmazeutische Dienstleistungen",
+  "back": "Zusätzlich vergütete Leistungen wie erweiterte Medikationsberatung bei Polymedikation."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Notdienstfonds",
+  "back": "Fonds, aus dem Apotheken eine Pauschale für Nacht- und Notdienste erhalten."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Wirtschaftlichkeitsgebot",
+  "back": "§ 12 SGB V: Leistungen müssen ausreichend, zweckmäßig und wirtschaftlich sein."
+ },
+ {
+  "domain": "ampreisv_sgb5",
+  "front": "Rx-Bonusverbot in der GKV",
+  "back": "Zuwendungen bei Rx-Abgabe zu Lasten der GKV sind unzulässig."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "CLP-Verordnung: Zweck",
+  "back": "Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen in der EU, Umsetzung des GHS (Verordnung (EG) Nr. 1272/2008)."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Signalwörter nach CLP",
+  "back": "Gefahr für schwerwiegende, Achtung für weniger schwerwiegende Kategorien."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "GHS06 Totenkopf",
+  "back": "Akute Toxizität der Kategorien 1 bis 3."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "GHS07 Ausrufezeichen",
+  "back": "Reizwirkung, Hautsensibilisierung, akute Toxizität der Kategorie 4."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "GHS05 Ätzwirkung",
+  "back": "Hautätzend, schwere Augenschäden, korrosiv gegenüber Metallen."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "GHS08 Gesundheitsgefahr",
+  "back": "Zum Beispiel krebserzeugend, erbgutverändernd, fortpflanzungsgefährdend, Aspirationsgefahr, organschädigend."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "GHS03 Flamme über Kreis",
+  "back": "Oxidierend, kann Brände fördern."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "H-Sätze und P-Sätze",
+  "back": "H beschreibt die Gefahr, P nennt Sicherheitshinweise zu Vorsorge, Reaktion, Lagerung und Entsorgung."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "H225",
+  "back": "Flüssigkeit und Dampf leicht entzündbar."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "H300",
+  "back": "Lebensgefahr bei Verschlucken."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "P280",
+  "back": "Schutzhandschuhe, Schutzkleidung und Augenschutz tragen."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Sicherheitsdatenblatt",
+  "back": "16 Abschnitte, Grundlage für Betriebsanweisung und Unterweisung."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Betriebsanweisung nach GefStoffV",
+  "back": "Arbeitsplatzbezogene Information über Gefahren, Schutzmaßnahmen, Verhalten im Notfall und Erste Hilfe."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Unterweisung nach GefStoffV",
+  "back": "Vor Aufnahme der Tätigkeit und danach mindestens jährlich, dokumentiert."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Gefährdungsbeurteilung",
+  "back": "Vor Aufnahme der Tätigkeit mit Gefahrstoffen, bei Änderungen anzupassen."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Medizinprodukt: Abgrenzung",
+  "back": "Hauptwirkung nicht pharmakologisch, immunologisch oder metabolisch, sondern physikalisch oder mechanisch."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Risikoklassen von Medizinprodukten",
+  "back": "I, IIa, IIb und III, von niedrigem bis hohem Risiko."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "CE-Kennzeichnung",
+  "back": "Nachweis der Konformität nach der EU-Verordnung über Medizinprodukte (MDR)."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Meldung von Vorkommnissen bei Medizinprodukten",
+  "back": "An das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "HWG und verschreibungspflichtige Arzneimittel",
+  "back": "Publikumswerbung unzulässig, Fachwerbung gegenüber Ärzten und Apothekern zulässig."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "HWG und Dankschreiben",
+  "back": "Werbung mit Dank- und Empfehlungsschreiben außerhalb der Fachkreise unzulässig."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "HWG und Werbegaben",
+  "back": "Bei verschreibungspflichtigen Arzneimitteln unzulässig, sonst geringwertige Kleinigkeiten."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Schweigepflicht nach Strafgesetzbuch",
+  "back": "Gilt für Apotheker und ihre berufsmäßigen Gehilfen, unbefugtes Offenbaren ist strafbar."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Gesundheitsdaten nach DSGVO",
+  "back": "Besondere Kategorie personenbezogener Daten nach Art. 9, besonderer Schutz."
+ },
+ {
+  "domain": "sonstiges_recht",
+  "front": "Zuständige Kammer in Brandenburg",
+  "back": "Landesapothekerkammer Brandenburg, zuständig für Berufsordnung und Berufsaufsicht."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Rezeptur: Definition",
+  "back": "Herstellung eines Arzneimittels in der Apotheke im Einzelfall auf ärztliche Verschreibung oder Kundenwunsch für einen bestimmten Patienten."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Defektur: Definition und Mengengrenze",
+  "back": "Herstellung im Voraus für mehrere Abgaben, bis zu 100 abgabefertige Packungen pro Tag, bei regelmäßig verschriebenen Arzneimitteln."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Wann ist eine Herstellungsanweisung nötig?",
+  "back": "Für Defektur und Rezeptur. Sie beschreibt Zusammensetzung, Arbeitsschritte, Geräte, Verpackung, Kennzeichnung und Haltbarkeit."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Was prüft die Plausibilitätsprüfung?",
+  "back": "Dosierung, Anwendungsart, Verträglichkeit der Bestandteile und Haltbarkeit. Sie erfolgt vor der Herstellung und wird dokumentiert."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Was bedeutet NRF?",
+  "back": "Neues Rezeptur-Formularium, Sammlung geprüfter Standardrezepturen mit Hinweisen zu Stabilität und Plausibilität."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Prüfzertifikat und Identitätsprüfung",
+  "back": "Das Zertifikat des Herstellers wird anerkannt, die Identität jedes Behältnisses prüft die Apotheke trotzdem selbst."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Welche Zubereitungen sind ohne Konservierung kaum haltbar?",
+  "back": "Wasserhaltige Zubereitungen wie O/W-Cremes, weil Keime Wasser als Nährboden nutzen."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Kationisch plus anionisch: Problem?",
+  "back": "Inkompatibilität durch Ionenpaarbildung mit Wirkverlust, zum Beispiel Benzalkoniumchlorid mit Natriumlaurylsulfat."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Salicylsäure und Eisen",
+  "back": "Die phenolische Hydroxygruppe bildet mit Eisen(III) einen violetten Komplex, daher keine Eisenspatel."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Mischungskreuz: Zweck",
+  "back": "Berechnet die Mengen zweier Ausgangskonzentrationen, um eine gewünschte Zwischenkonzentration zu erhalten."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Berechnung: 100 g Salbe mit 2 Prozent Wirkstoff",
+  "back": "2 g Wirkstoff und 98 g Grundlage."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Wie viel Wirkstoff in 250 g Creme mit 0,5 Prozent?",
+  "back": "1,25 g."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Hydrophile Grundlage: Beispiel",
+  "back": "Macrogolsalbe, wasserlöslich und abwaschbar."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Lipophile Grundlage: Beispiele",
+  "back": "Vaselin, Hartfett und Paraffin, ohne Wasseranteil und okklusiv."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Absorptionsgrundlage: Merkmal",
+  "back": "Wollwachsalkoholsalbe kann Wasser aufnehmen und bildet eine W/O-Emulsion."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "O/W-Creme: Merkmale",
+  "back": "Äußere Phase wässrig, kühlend, abwaschbar, ohne Konservierung rasch verderblich."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "W/O-Creme: Merkmale",
+  "back": "Äußere Phase ölig, fettend, besser haltbar, schwerer abwaschbar."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Welche Waage bei Rezepturen?",
+  "back": "Eine geprüfte Waage mit ausreichender Genauigkeit, keine Haushaltswaage."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Kleine Wirkstoffmengen genau dosieren",
+  "back": "Verreibung mit Füllstoff oder Stammlösung herstellen und verdünnen."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Pflichtangaben der Rezepturkennzeichnung",
+  "back": "Apotheke, Patient, Wirkstoffe nach Art und Menge, Herstellungsdatum, Aufbrauchfrist und Gebrauchsanweisung."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Wer trägt die Verantwortung für Rezepturen?",
+  "back": "Der Apothekenleiter. Er kann Aufgaben delegieren, die Verantwortung aber nicht abgeben."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Wasserqualität für Rezepturen",
+  "back": "Gereinigtes Wasser nach Arzneibuch, für Parenteralia Wasser für Injektionszwecke."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Verdünnung 1 zu 1000",
+  "back": "0,1 Prozent, also 1 g in 1000 ml."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Verdrängungsfaktor bei Suppositorien",
+  "back": "Gibt an, wie viel Grundmasse ein Gramm Wirkstoff verdrängt, und korrigiert die Einwaage der Grundmasse."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Augentropfen: Anforderungen",
+  "back": "Steril, annähernd isoton, verträglicher pH, geeignetes Behältnis."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Wann ist die Aufbrauchfrist besonders wichtig?",
+  "back": "Bei Rezepturen mit Wasseranteil und nach Anbruch, weil die Haltbarkeit dort kürzer ist als bei trockenen Produkten."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Rezeptur aus Fertigarzneimittel: Haltbarkeit",
+  "back": "Sie darf das Verfalldatum des Ausgangsprodukts nicht überschreiten und wird meist kürzer angesetzt."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Wann Rücksprache mit dem Arzt?",
+  "back": "Bei Zweifeln an Dosis, Verträglichkeit, Vollständigkeit der Verschreibung oder Haltbarkeit, vor der Herstellung."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Kreuzkontamination vermeiden",
+  "back": "Geräte und Arbeitsplatz zwischen Herstellungen reinigen, Wirkstoffe eindeutig kennzeichnen, getrennte Arbeitsmittel nutzen."
+ },
+ {
+  "domain": "rezeptur_defektur",
+  "front": "Herstellungsprotokoll: Inhalt",
+  "back": "Einwaagen, Chargen der Ausgangsstoffe, Herstellungsdatum, Ergebnis der Prüfung und Unterschrift."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Zerfallszeiten nach Ph. Eur.",
+  "back": "Unüberzogene Tabletten 15 Minuten, Filmtabletten 30 Minuten, überzogene Tabletten 60 Minuten, jeweils in Wasser bei 37 °C."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Retardtablette teilen oder mörsern?",
+  "back": "Nur teilen, wenn eine Bruchkerbe oder ein Herstellerhinweis es erlaubt. Mörsern zerstört die Retardierung und kann Dose Dumping auslösen."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "HLB-Wert",
+  "back": "Maß für das Verhältnis von hydrophilen zu lipophilen Anteilen eines Emulgators. Etwa 3 bis 8 für W/O, etwa 8 bis 18 für O/W."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Creme, Gel, Paste im Vergleich",
+  "back": "Creme: Emulsion mit Emulgator. Gel: quellfähiges Polymergerüst mit Wasser oder Lösungsmittel. Paste: Salbe mit hohem Anteil an dispergierten Pulvern."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Dampfsterilisation, Referenzbedingung",
+  "back": "Mindestens 15 Minuten bei 121 °C mit gesättigtem Wasserdampf im Autoklaven."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Sterilisation mit trockener Hitze",
+  "back": "Referenz: mindestens 2 Stunden bei 160 °C. Geeignet für Glas, Metall und fette Öle."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Strahlensterilisation",
+  "back": "Referenzdosis 25 kGy. Für hitzeempfindliche Produkte, Einmalmaterial und Medizinprodukte."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Sterilfiltration",
+  "back": "Membranfilter mit 0,22 µm Porenweite halten Bakterien zurück. Für hitzelabile Lösungen."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Pyrogene und Endotoxintest",
+  "back": "Pyrogene sind meist Endotoxine gramnegativer Bakterien und überstehen die Sterilisation. Nachweis mit dem LAL-Test."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Isotonie in der Praxis",
+  "back": "0,9 % Natriumchlorid und etwa 5 % Glucose sind annähernd isoton zu Blut, Osmolarität etwa 290 mOsm/l."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Friabilität",
+  "back": "Prüfung des Abriebs unüberzogener Tabletten. Der Masseverlust soll höchstens 1 % betragen."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Stokes-Gesetz bei Suspensionen",
+  "back": "Die Sedimentation steigt mit dem Quadrat des Teilchenradius und sinkt mit höherer Viskosität der äußeren Phase."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Noyes-Whitney-Gleichung",
+  "back": "Die Lösungsgeschwindigkeit wächst mit Oberfläche und Konzentrationsgefälle und sinkt mit größerer Diffusionsschicht. Mikronisieren beschleunigt sie."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Funktionelle Hilfsstoffe in Tabletten",
+  "back": "Füllstoff: Lactose. Bindemittel: Povidon. Sprengmittel: Croscarmellose. Schmiermittel: Magnesiumstearat. Fließregulierer: hochdisperses Siliciumdioxid."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Magensaftresistente Arzneiformen",
+  "back": "Überzug aus Polymeren wie Eudragit L, der im Sauren unlöslich ist. Prüfung: 2 Stunden Salzsäure, dann Phosphatpuffer pH 6,8. Nicht mörsern."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Lyophilisation",
+  "back": "Gefriertrocknung: Das Eis sublimiert im Vakuum. Geeignet für hitzelabile Stoffe wie Proteine und Impfstoffe."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Liposomen",
+  "back": "Kugeln aus Phospholipid-Doppelschicht mit wässrigem Kern. Sie transportieren hydrophile und lipophile Wirkstoffe, zum Beispiel liposomales Doxorubicin."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Polymorphie",
+  "back": "Ein Wirkstoff in verschiedenen Kristallmodifikationen. Unterschiede in Löslichkeit, Schmelzpunkt, Stabilität und Bioverfügbarkeit sind möglich."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Hausner-Faktor",
+  "back": "Quotient aus Stampfdichte und Schüttdichte. Werte über etwa 1,25 sprechen für schlechte Fließfähigkeit."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Aufbrauchfrist von Augentropfen",
+  "back": "Konservierte Mehrdosenbehältnisse: 4 Wochen nach Anbruch. Unkonservierte Einzeldosen: sofort verwerfen."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Teilchengröße für Inhalativa",
+  "back": "Etwa 1 bis 5 µm erreichen die tiefen Atemwege. Größere Teilchen bleiben im Rachen hängen."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Transdermale Systeme",
+  "back": "Reservoir- und Matrixpflaster geben den Wirkstoff gleichmäßig ab. Wärme und Fieber steigern die Resorption und können überdosieren."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Ölige Injektionslösungen",
+  "back": "Nur intramuskulär oder subkutan, niemals intravenös, wegen der Gefahr einer Fettembolie."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Glastypen für Behältnisse",
+  "back": "Typ I Borosilikat ist am beständigsten und für Parenteralia bevorzugt. Typ II ist oberflächenbehandelt, Typ III normales Natron-Kalk-Glas."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "RGT-Regel",
+  "back": "Eine Temperaturerhöhung um 10 K steigert die Reaktionsgeschwindigkeit etwa auf das Zwei- bis Dreifache."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "ICH-Stabilitätsprüfung",
+  "back": "Langzeit: 25 °C und 60 % relative Feuchte. Beschleunigt: 40 °C und 75 % relative Feuchte über 6 Monate."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Hartkapselgrößen",
+  "back": "Größe 0 fasst etwa 0,68 ml, Größe 000 etwa 1,37 ml. Je höher die Zahl, desto kleiner die Kapsel (mit Ausnahme der Nullen)."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Rektale und sublinguale Gabe",
+  "back": "Beide umgehen den First-Pass-Effekt teilweise (rektal) oder weitgehend (sublingual). Beispiel sublingual: Glyceroltrinitrat."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Brausetabletten und Natrium",
+  "back": "Natriumhydrogencarbonat liefert das Kohlendioxid. Der Natriumgehalt ist bei Hypertonie und Herzinsuffizienz zu beachten."
+ },
+ {
+  "domain": "arzneiformen",
+  "front": "Lagerungsangaben nach Ph. Eur.",
+  "back": "Im Kühlschrank: 2 bis 8 °C. Kühl: 8 bis 15 °C. Raumtemperatur: 15 bis 25 °C."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Absolute Bioverfügbarkeit F",
+  "back": "F = (AUC oral / Dosis oral) : (AUC i.v. / Dosis i.v.). Bei intravenöser Gabe ist F gleich 1."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Eliminationskonstante und Halbwertszeit",
+  "back": "k = 0,693 / t½. Nach einer Halbwertszeit ist die Hälfte, nach drei sind noch 12,5 % im Körper."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Zeit bis zum Steady State",
+  "back": "Etwa vier bis fünf Halbwertszeiten, unabhängig vom Dosierintervall."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Verteilungsvolumen Vd",
+  "back": "Vd = Dosis / C0. Hohe Werte zeigen Anreicherung im Gewebe an, zum Beispiel bei Amiodaron."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Clearance",
+  "back": "CL = k · Vd. Gibt das pro Zeit vollständig gereinigte Plasmavolumen an. t½ = 0,693 · Vd / CL."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Aufsättigungsdosis",
+  "back": "Vd · Zielkonzentration / F. Dient dazu, bei langer Halbwertszeit den Zielbereich rasch zu erreichen."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Erhaltungsdosis",
+  "back": "Dosierrate = CL · Css / F. Je Intervall: Rate mal Intervall."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Elimination nullter Ordnung",
+  "back": "Konstante Menge pro Zeit, Enzyme gesättigt. Beispiele: Ethanol, Phenytoin im oberen Bereich, hohe Salicylatdosen."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "CYP3A4: Hemmer und Induktoren",
+  "back": "Hemmer: Clarithromycin, Ketoconazol, Grapefruitsaft. Induktoren: Rifampicin, Carbamazepin, Phenytoin, Johanniskraut."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "CYP2D6 und Codein",
+  "back": "Aktivierung von Codein zu Morphin. Poor Metabolizer: wenig Wirkung. Ultraschnelle Metabolisierer: Gefahr einer Atemdepression."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "CYP2C19 und Clopidogrel",
+  "back": "Clopidogrel ist ein Prodrug. Bei Poor Metabolizern bleibt die Thrombozytenhemmung schwächer."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "CYP1A2 und Rauchen",
+  "back": "Rauchen induziert CYP1A2 (Clozapin, Theophyllin). Nach Rauchstopp steigen die Spiegel."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Phase I und Phase II",
+  "back": "Phase I: Oxidation, Reduktion, Hydrolyse. Phase II: Konjugation wie Glucuronidierung, Sulfatierung, Acetylierung."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "pH-Verteilung schwacher Säuren und Basen",
+  "back": "Ungeladene Formen werden resorbiert. Säuren sind bei niedrigem pH weniger ionisiert, Basen bei hohem pH."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Ionenfalle im Urin",
+  "back": "Alkalisierung beschleunigt die Ausscheidung schwacher Säuren (Salicylat), Ansäuerung die schwacher Basen."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "BCS-Klassen",
+  "back": "I hohe Löslichkeit, hohe Permeabilität. II niedrige Löslichkeit, hohe Permeabilität. III hohe Löslichkeit, niedrige Permeabilität. IV beides niedrig."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Bioäquivalenz",
+  "back": "90 %-Konfidenzintervall für AUC und Cmax-Verhältnis innerhalb von 80 bis 125 %."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "P-Glykoprotein",
+  "back": "Efflux-Transporter in Darm, Niere, Leber und Blut-Hirn-Schranke. Substrat: Digoxin. Hemmer: Verapamil, Clarithromycin."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Cockcroft-Gault",
+  "back": "(140 minus Alter) · kg / (72 · Serumkreatinin in mg/dl), bei Frauen mal 0,85. Ergebnis in ml/min."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Talspiegel",
+  "back": "Entnahme kurz vor der nächsten Gabe im Steady State, zum Beispiel bei Vancomycin und Aminoglykosiden."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Enterohepatischer Kreislauf",
+  "back": "Biliär ausgeschiedene Konjugate werden im Darm gespalten und zurückresorbiert. Das verlängert die Wirkdauer."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Blut-Hirn-Schranke",
+  "back": "Passieren kleine, lipophile, ungeladene Moleküle. P-gp schützt das Gehirn vor vielen Stoffen."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "First-Pass-Effekt",
+  "back": "Metabolismus bei der ersten Leberpassage nach oraler Gabe. Beispiele: Propranolol, Glyceroltrinitrat, Morphin."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "DPYD und TPMT",
+  "back": "DPYD-Mangel: schwere Toxizität unter 5-Fluorouracil und Capecitabin. TPMT-Mangel: Knochenmarktoxizität unter Azathioprin."
+ },
+ {
+  "domain": "biopharmazie_pk",
+  "front": "Flip-Flop-Kinetik",
+  "back": "Bei Retardformen bestimmt die langsame Resorption den terminalen Abfall der Kurve, nicht die Elimination."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Formel Mischungskreuz",
+  "back": "Teile = gewünschte Konzentration minus Konzentration der Verdünnung; Gesamtmasse = Summe der Teile. Menge der starken Lösung = Gesamtmenge mal Teil/Summe."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Wie viel mg entsprechen 1 % (m/V)?",
+  "back": "10 mg pro mL, also 1 g pro 100 mL."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Ethanol-Umrechnung: 70 % aus 96 %",
+  "back": "Teile Ethanol 96 % : Teile Wasser = 70 : 26."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Formel Infusionsrate",
+  "back": "Rate (mL/h) = Volumen (mL) geteilt durch Zeit (h)."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Tropfen pro Minute",
+  "back": "Tropfen/min = Rate (mL/h) mal Tropfen pro mL geteilt durch 60."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Standardtropfenzahl im Infusionsbesteck",
+  "back": "Meist 20 Tropfen pro mL für wässrige Lösungen, Angabe auf dem Besteck prüfen."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Dosis nach Gewicht",
+  "back": "Dosis = mg/kg mal Körpergewicht; Volumen = Dosis geteilt durch Konzentration (mg/mL)."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Mosteller-Formel",
+  "back": "KOF (m²) = Wurzel aus (Größe in cm mal Gewicht in kg geteilt durch 3600)."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Cockcroft-Gault, Männer",
+  "back": "CrCl = (140 minus Alter) mal Gewicht geteilt durch (72 mal Serumkreatinin in mg/dL)."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Cockcroft-Gault, Frauen",
+  "back": "Wie bei Männern, Ergebnis wird mit 0,85 multipliziert."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Halbwertszeit und Eliminationskonstante",
+  "back": "t1/2 = ln 2 geteilt durch k, also 0,693/k."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Anzahl der Halbwertszeiten bis Steady State",
+  "back": "Etwa vier bis fünf Halbwertszeiten."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Verdünnungsformel C1 mal V1",
+  "back": "C1 · V1 = C2 · V2. Damit lässt sich aus einer Stammlösung das benötigte Volumen für eine verdünnte Lösung berechnen."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Erhaltungsdosisrate",
+  "back": "Dosisrate = Clearance mal Css geteilt durch F."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Absolute Bioverfügbarkeit",
+  "back": "F = (AUC oral / Dosis oral) geteilt durch (AUC iv / Dosis iv)."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Clearance aus AUC",
+  "back": "CL = Dosis geteilt durch AUC (bei intravenöser Gabe)."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Verteilungsvolumen aus Bolusgabe",
+  "back": "Vd = Dosis geteilt durch Anfangskonzentration C0."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Osmolarität",
+  "back": "mOsm/L = Konzentration in mmol/L mal Zahl der dissoziierten Teilchen (NaCl: 2)."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Theoretische Osmolarität von NaCl 0,9 %",
+  "back": "Etwa 308 mOsm/L, 154 mmol/L Natrium und 154 mmol/L Chlorid."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Isotonie mit NaCl-Äquivalent",
+  "back": "Benötigtes NaCl = 0,9 g/100 mL minus (Wirkstoffmenge mal NaCl-Äquivalent)."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Insulin U100",
+  "back": "100 IE pro mL; 1 IE entspricht 0,01 mL."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Adrenalin 1:1000 und 1:10 000",
+  "back": "1:1000 enthält 1 mg/mL, 1:10 000 enthält 0,1 mg/mL."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Kalium-Konzentrat 7,45 %",
+  "back": "74,5 mg/mL KCl, das entspricht etwa 1 mmol Kalium pro mL."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Dichte und Volumen",
+  "back": "Volumen = Masse geteilt durch Dichte; Masse = Volumen mal Dichte."
+ },
+ {
+  "domain": "dosisberechnung",
+  "front": "Umrechnung µg/kg/min in mg/h",
+  "back": "µg/kg/min mal Gewicht mal 60 geteilt durch 1000 ergibt mg/h."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Was ist der Unterschied zwischen CYP-Hemmung und CYP-Induktion klinisch?",
+  "back": "Hemmung erhöht den Spiegel von Substraten (mehr Wirkung und Nebenwirkung, setzt schnell ein), Induktion senkt ihn (Wirkverlust, entwickelt sich über Tage bis Wochen)."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Nenne typische starke CYP3A4-Induktoren.",
+  "back": "Rifampicin, Carbamazepin, Phenytoin, Phenobarbital, Johanniskraut und Efavirenz."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Nenne typische starke CYP3A4-Hemmer.",
+  "back": "Clarithromycin, Itraconazol, Ketoconazol, Voriconazol, Ritonavir und Grapefruitsaft."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Wechselwirkung besteht zwischen Grapefruit und Statinen?",
+  "back": "Grapefruit hemmt intestinales CYP3A4. Simvastatin, Lovastatin und Atorvastatin steigen im Spiegel, Myopathie droht."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Warum verliert Clopidogrel unter Omeprazol an Wirkung?",
+  "back": "Omeprazol und Esomeprazol hemmen CYP2C19, das Clopidogrel zum aktiven Metaboliten umwandelt. Pantoprazol ist die bessere Wahl."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Warum ist Paroxetin bei Tamoxifen ungünstig?",
+  "back": "Paroxetin hemmt CYP2D6, das Tamoxifen zu Endoxifen aktiviert. Die Wirksamkeit kann sinken."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Warum wirkt Codein bei CYP2D6-Hemmung schwächer?",
+  "back": "Codein wird erst durch CYP2D6 in Morphin umgewandelt. Ohne Umwandlung bleibt die analgetische Wirkung gering."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Was passiert, wenn ein Clozapinpatient mit dem Rauchen aufhört?",
+  "back": "CYP1A2 wird nicht mehr induziert, der Clozapinspiegel steigt. Dosisanpassung und Spiegelkontrolle sind nötig."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Antibiotika hemmen CYP1A2 und erhöhen Theophyllin?",
+  "back": "Ciprofloxacin, auch Enoxacin. Fluvoxamin hemmt CYP1A2 ebenfalls und erhöht Theophyllin und Clozapin."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche QT-verlängernden Stoffe sind besonders bekannt?",
+  "back": "Haloperidol, Citalopram, Makrolide, Fluorchinolone, Ondansetron, Amiodaron und Sotalol."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Elektrolytstörungen verstärken das QT-Risiko?",
+  "back": "Hypokaliämie, Hypomagnesiämie und Hypokalzämie, außerdem Bradykardie."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Höchstdosis gilt für Citalopram bei über 60-Jährigen?",
+  "back": "20 mg pro Tag, für jüngere Erwachsene gelten höchstens 40 mg pro Tag."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Was ist ein Serotoninsyndrom?",
+  "back": "Überstimulation des serotonergen Systems mit Unruhe, Tremor, Schwitzen, Durchfall, Hyperreflexie und Fieber, zum Beispiel durch SSRI plus Tramadol, Linezolid oder MAO-Hemmer."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Stoffe können mit SSRI ein Serotoninsyndrom auslösen?",
+  "back": "Tramadol, Linezolid, MAO-Hemmer, Triptane, Johanniskraut, Methylenblau und Lithium."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Gefahr birgt Tyramin bei MAO-Hemmern?",
+  "back": "Hypertensive Krise nach Verzehr tyraminreicher Lebensmittel wie gereiftem Käse, Salami oder Sojasauce."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Wie wird ein Wechsel von Fluoxetin auf einen MAO-Hemmer gestaltet?",
+  "back": "Wegen der langen Halbwertszeit von Fluoxetin ist ein Abstand von etwa fünf Wochen einzuhalten."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Mittel binden mehrwertige Kationen und verlieren an Resorption?",
+  "back": "Tetrazykline, Fluorchinolone, Levothyroxin und Bisphosphonate bilden mit Calcium, Magnesium, Eisen und Aluminium Komplexe."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welcher Abstand ist für Levothyroxin zu Calcium und Eisen sinnvoll?",
+  "back": "Levothyroxin nüchtern, mindestens vier Stunden Abstand zu Calcium-, Eisen- und Magnesiumpräparaten."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Wie ist ein Bisphosphonat einzunehmen?",
+  "back": "Morgens nüchtern mit viel Leitungswasser, 30 Minuten aufrecht bleiben und erst danach essen."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Was ist das Triple Whammy?",
+  "back": "Die Kombination aus ACE-Hemmer oder Sartan, Diuretikum und NSAR, die zu akutem Nierenversagen führen kann."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Kombinationen verursachen Hyperkaliämie?",
+  "back": "ACE-Hemmer oder Sartane mit Spironolacton, Trimethoprim, Kaliumpräparaten oder NSAR."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Wechselwirkung besteht zwischen Nitraten und PDE-5-Hemmern?",
+  "back": "Schwere Hypotonie durch verstärkten cGMP-Effekt, die Kombination ist kontraindiziert."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Was geschieht bei Lithium und NSAR?",
+  "back": "NSAR vermindern die renale Lithiumausscheidung, der Lithiumspiegel steigt und eine Intoxikation droht. Auch Thiazide und ACE-Hemmer wirken so."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Wie wirkt Allopurinol auf Azathioprin?",
+  "back": "Allopurinol hemmt die Xanthinoxidase, 6-Mercaptopurin reichert sich an. Azathioprin wird auf etwa ein Viertel der Dosis gesenkt."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Folge hat Valproat auf Lamotrigin?",
+  "back": "Valproat hemmt die Glukuronidierung von Lamotrigin, der Spiegel steigt etwa auf das Doppelte, die Lamotrigindosis wird reduziert."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Welche Folge hat Meropenem für Valproat?",
+  "back": "Carbapeneme senken den Valproatspiegel stark, Krampfanfälle drohen. Die Kombination ist zu vermeiden."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Wie sollen ASS und Ibuprofen zeitlich eingenommen werden?",
+  "back": "ASS mindestens 30 Minuten vor Ibuprofen, damit Ibuprofen die Thrombozytenhemmung von ASS nicht abschwächt."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Wie wirken Colestyramin und andere Arzneistoffe zusammen?",
+  "back": "Colestyramin bindet viele Arzneistoffe im Darm. Andere Mittel mindestens eine Stunde vorher oder vier bis sechs Stunden nachher einnehmen."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Wie lässt sich die Halbwertszeit aus Volumen und Clearance berechnen?",
+  "back": "t½ gleich 0,693 mal Verteilungsvolumen geteilt durch Clearance. Halbiert eine Wechselwirkung die Clearance, verdoppelt sich die Halbwertszeit."
+ },
+ {
+  "domain": "wechselwirkungen",
+  "front": "Was bedeutet pharmakodynamische Wechselwirkung?",
+  "back": "Zwei Stoffe beeinflussen sich in der Wirkung am Rezeptor oder über denselben Effekt, ohne dass sich ihre Spiegel ändern, zum Beispiel additive Sedierung."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "ACE-Hemmer: Ursache des Reizhustens?",
+  "back": "Anstieg von Bradykinin und Substanz P, weil ACE diese Peptide nicht mehr abbaut. Sartane lösen ihn kaum aus."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Welche ACE-Hemmer-Nebenwirkung ist selten, aber lebensbedrohlich?",
+  "back": "Das Angioödem (Bradykinin), vor allem an Lippen, Zunge und Kehlkopf. Der Wirkstoff muss sofort abgesetzt werden."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "ACE-Hemmer und Sartane in der Schwangerschaft?",
+  "back": "Kontraindiziert, vor allem ab dem zweiten Trimenon, fetotoxisch (Nierenschäden, Oligohydramnion). Alternative: Methyldopa, Labetalol, Nifedipin."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Welche zwei Laborwerte kontrolliert man unter ACE-Hemmer plus Spironolacton?",
+  "back": "Kalium und Kreatinin, wegen des Risikos einer Hyperkaliämie."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Sacubitril/Valsartan nach ACE-Hemmer: Abstand?",
+  "back": "Mindestens 36 Stunden wegen des Angioödemrisikos."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Beta-1-selektive Betablocker (Beispiele)?",
+  "back": "Metoprolol, Bisoprolol, Nebivolol. Bei Asthma sind sie eher vertretbar als unselektive, aber nur mit Vorsicht."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Warum Betablocker bei Diabetes mit Insulin beachten?",
+  "back": "Sie maskieren adrenerge Hypoglykämiezeichen wie Tachykardie und Tremor. Schwitzen bleibt."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Typische Nebenwirkung von Amlodipin?",
+  "back": "Knöchelödeme durch Gefäßerweiterung und erhöhten Kapillardruck."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Typische Nebenwirkung von Verapamil?",
+  "back": "Obstipation, Bradykardie, AV-Block. Nicht mit Betablocker kombinieren."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Thiazide: wichtige Nebenwirkungen?",
+  "back": "Hypokaliämie, Hyponatriämie, Hyperurikämie, Blutzuckeranstieg. Die Calciumausscheidung sinkt."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Schleifendiuretika: Risiko bei hoher Dosierung?",
+  "back": "Ototoxizität (Tinnitus, Hörverlust), Hypokaliämie, Volumenmangel."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Eplerenon gegenüber Spironolacton?",
+  "back": "Selektiver am Mineralocorticoidrezeptor, daher weniger Gynäkomastie."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Simvastatin plus Clarithromycin?",
+  "back": "CYP3A4-Hemmung erhöht den Statinspiegel: Myopathie, Rhabdomyolyse. Pausieren oder Alternative wählen."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Ezetimib: Wirkprinzip?",
+  "back": "Hemmt den NPC1L1-Transporter im Dünndarm und senkt die Cholesterinresorption."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Evolocumab: Wirkprinzip und Anwendung?",
+  "back": "Antikörper gegen PCSK9, subkutane Injektion, senkt LDL stark."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Vitamin-K-Antagonisten: Mechanismus?",
+  "back": "Hemmung der Vitamin-K-Epoxid-Reduktase, Faktoren II, VII, IX, X sowie Protein C und S werden funktionslos."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Antidot bei Phenprocoumon-Überdosierung?",
+  "back": "Vitamin K (Phytomenadion), bei schwerer Blutung zusätzlich PPSB."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Johanniskraut und Phenprocoumon?",
+  "back": "Enzyminduktion senkt den INR, die Wirkung lässt nach."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Antikoagulation in der Schwangerschaft?",
+  "back": "Niedermolekulares Heparin. Cumarine sind embryotoxisch, DOAK nicht empfohlen."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Antidot von Heparin?",
+  "back": "Protamin. UFH wird vollständig, NMH nur teilweise neutralisiert."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "HIT Typ II: Merkmale?",
+  "back": "Thrombozytenabfall meist nach 5 bis 14 Tagen, prothrombotisch. Heparin absetzen, Argatroban oder Danaparoid."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Kontrollparameter von UFH und Cumarinen?",
+  "back": "UFH: aPTT. Cumarine: INR (Quick)."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Wirkprinzip Rivaroxaban und Apixaban?",
+  "back": "Direkte Hemmung von Faktor Xa. Rivaroxaban 15 und 20 mg mit der Mahlzeit."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Dabigatran: Antidot und Besonderheit?",
+  "back": "Idarucizumab. Kapseln nicht öffnen, überwiegend renale Elimination."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Apixaban-Dosisreduktion bei Vorhofflimmern?",
+  "back": "2,5 mg zweimal täglich bei mindestens zwei von drei: Alter ab 80, Gewicht bis 60 kg, Kreatinin ab 1,5 mg/dl."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "DOAK bei mechanischer Herzklappe?",
+  "back": "Nicht geeignet, Phenprocoumon bleibt Standard."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "ASS 100 mg: Wirkmechanismus?",
+  "back": "Irreversible Hemmung der COX-1 der Thrombozyten, Wirkung für die Lebensdauer des Thrombozyten."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Clopidogrel und Omeprazol?",
+  "back": "Omeprazol hemmt CYP2C19 und mindert die Aktivierung des Prodrugs. Pantoprazol ist vorzuziehen."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Digoxin: wichtigste Risikokonstellation?",
+  "back": "Hypokaliämie, Niereninsuffizienz und Wechselwirkungen steigern die Toxizität."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Amiodaron: Kontrollen?",
+  "back": "Schilddrüse, Lunge, Leber, Augen. Lange Halbwertszeit über Wochen."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Nitrate: Toleranz und Verbot?",
+  "back": "Nitratfreies Intervall nötig. Kombination mit PDE-5-Hemmern ist kontraindiziert."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Metformin: wichtige Warnung?",
+  "back": "Laktatazidose bei Niereninsuffizienz oder Kontrastmittel. Langzeit: Vitamin-B12-Mangel."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "SGLT2-Hemmer: Nebenwirkungen?",
+  "back": "Genitalmykosen, Harnwegsinfekte, euglykämische Ketoazidose. Bei akuter Erkrankung pausieren."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Insulin: Lagerung?",
+  "back": "Ungeöffnet im Kühlschrank bei 2 bis 8 Grad, angebrochen bei Raumtemperatur etwa vier Wochen, nicht einfrieren."
+ },
+ {
+  "domain": "herz_kreislauf",
+  "front": "Hypoglykämie bei Bewusstsein: Maßnahme?",
+  "back": "Etwa 15 bis 20 g schnelle Kohlenhydrate. Bei Bewusstlosigkeit Glukagon."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Penicilline: Wirkmechanismus?",
+  "back": "Hemmung der Transpeptidasen (PBP), gestörte Zellwandvernetzung, bakterizid."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Clavulansäure: Aufgabe?",
+  "back": "Beta-Laktamase-Inhibitor, schützt Amoxicillin vor Abbau."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Makrolide: Wirkort und Wechselwirkung?",
+  "back": "50S-Ribosom. Clarithromycin hemmt CYP3A4 und verlängert die QT-Zeit."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Fluorchinolone: Warnhinweise?",
+  "back": "Sehnenschäden, Chelatbildung mit Ca, Mg, Fe, QT-Verlängerung, Krampfschwelle."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Tetracycline: Beratung?",
+  "back": "Aufrecht mit Wasser, keine Milch, Lichtschutz, nicht bei Kindern unter acht Jahren."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Aminoglykoside: Hauptnebenwirkungen?",
+  "back": "Nephrotoxizität und Ototoxizität, Spiegelkontrolle nötig."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Vancomycin: Infusionsreaktion?",
+  "back": "Red-Man-Syndrom bei schneller Gabe, daher langsam infundieren."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Linezolid: Wechselwirkung?",
+  "back": "Schwache MAO-Hemmung, Serotoninsyndrom mit serotonergen Arzneistoffen."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Co-trimoxazol: Besonderheiten?",
+  "back": "Folsäureantagonisten, Hyperkaliämie, Sulfonamidallergie."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Metronidazol und Alkohol?",
+  "back": "Disulfiramartige Reaktion, Alkohol bis zwei Tage nach der Therapie meiden."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Rifampicin: Auffälligkeiten?",
+  "back": "Starker CYP-Induktor, orange Verfärbung von Urin und Tränen, Wirkverlust der Pille."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Standardtherapie der Tuberkulose?",
+  "back": "Isoniazid, Rifampicin, Pyrazinamid, Ethambutol. Pyridoxin gegen Neuropathie."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "MRSA: Resistenzmechanismus?",
+  "back": "mecA-Gen kodiert PBP2a mit niedriger Beta-Laktam-Affinität."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "ESBL: Mittel der Wahl bei schwerem Verlauf?",
+  "back": "Carbapeneme."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Azol-Antimykotika: Wirkprinzip?",
+  "back": "Hemmung der Lanosterol-14-alpha-Demethylase, Ergosterolsynthese gestört."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Amphotericin B: Wirkprinzip?",
+  "back": "Bindet Ergosterol und bildet Poren in der Pilzmembran. Nephrotoxisch."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Aciclovir: selektive Aktivierung?",
+  "back": "Durch virale Thymidinkinase, dann Hemmung der viralen DNA-Polymerase."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Oseltamivir: Zeitfenster?",
+  "back": "Beginn möglichst in den ersten 48 Stunden, Neuraminidasehemmer."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Dolutegravir und Kationen?",
+  "back": "Chelatbildung mit Ca, Mg, Fe, Al, Zn. Zeitlichen Abstand einhalten."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Lebendimpfstoffe: Gegenanzeigen?",
+  "back": "Schwere Immunsuppression und Schwangerschaft."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Methotrexat bei Rheuma: Einnahme?",
+  "back": "Einmal wöchentlich. Folsäure am Folgetag. Tägliche Einnahme kann tödlich sein."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Cisplatin: Nebenwirkungen und Schutz?",
+  "back": "Nephro-, Oto-, Neurotoxizität, starke Emesis. Hydratation, Antiemetika."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Doxorubicin: begrenzende Toxizität?",
+  "back": "Kardiotoxizität, kumulative Gesamtdosis, rote Urinfärbung."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Vincristin: Warnung?",
+  "back": "Nur intravenös, intrathekal tödlich. Neuropathie."
+ },
+ {
+  "domain": "infektiologie_onkologie",
+  "front": "Cyclophosphamid: Schutz der Blase?",
+  "back": "Mesna bindet Acrolein, dazu viel trinken."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Warum ist Codein bei Kindern unter 12 Jahren kontraindiziert?",
+  "back": "Wegen CYP2D6-Polymorphismus kann Codein unvorhersehbar zu viel Morphin bilden, es droht Atemdepression."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Was ist die Kinderdosis von Paracetamol pro Einzelgabe?",
+  "back": "Etwa 10 bis 15 mg/kg, Tageshöchstdosis 60 mg/kg."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Wie viel Ibuprofen darf ein Kind pro Tag höchstens erhalten?",
+  "back": "Höchstens 30 mg/kg Körpergewicht pro Tag, Einzeldosis 7 bis 10 mg/kg."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Opioid-Umrechnung Morphin oral zu Oxycodon oral?",
+  "back": "Etwa 2:1, die Dosis wird klinisch individuell angepasst."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Warum ist Naloxon nur kurz wirksam?",
+  "back": "Seine Halbwertszeit liegt bei etwa einer Stunde, daher kann nach dem Abklingen erneut Atemdepression auftreten."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Was ist Flumazenil?",
+  "back": "Ein Antagonist am Benzodiazepin-Rezeptor, kurz wirksam, Gefahr von Resedierung und Entzugskrämpfen."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Was bewirkt Benserazid in Madopar?",
+  "back": "Es hemmt die periphere Dopa-Decarboxylase und verringert periphere Nebenwirkungen von Levodopa."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Antidot bei Paracetamolvergiftung?",
+  "back": "Acetylcystein, es füllt Glutathion auf und bindet den toxischen Metaboliten NAPQI."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Warum soll Omeprazol vor dem Essen genommen werden?",
+  "back": "Die Protonenpumpe ist nach Nahrungsaufnahme aktiv, nur dann wird der PPI wirksam gebunden."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Welche PPI-Wechselwirkung gilt für Clopidogrel?",
+  "back": "Omeprazol und Esomeprazol hemmen CYP2C19 und mindern die Aktivierung von Clopidogrel."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Wirkmechanismus von Aprepitant?",
+  "back": "Antagonismus am Neurokinin-1-Rezeptor, wirksam gegen verzögertes Erbrechen."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Nebenwirkung von Ondansetron?",
+  "back": "QT-Verlängerung und Obstipation, Wirkung über 5-HT3-Rezeptorblockade."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Warum ist Salmeterol bei Asthma nicht allein einzusetzen?",
+  "back": "Ein LABA ohne ICS erhöht das Risiko schwerer Exazerbationen, es wird mit einem Kortikoid kombiniert."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Welcher LABA wirkt schnell und lang?",
+  "back": "Formoterol, deshalb auch in fester Kombination mit ICS als Bedarfsmedikation nutzbar."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Typische Nebenwirkung von Tiotropium?",
+  "back": "Mundtrockenheit, selten Harnverhalt (anticholinerg)."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Wechselwirkung Theophyllin und Ciprofloxacin?",
+  "back": "Ciprofloxacin hemmt CYP1A2, der Theophyllinspiegel steigt, Krampf- und Rhythmusrisiko."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Therapeutischer Bereich von Lithium (Erhaltung)?",
+  "back": "Etwa 0,6 bis 0,8 mmol/l, Messung 12 Stunden nach der letzten Dosis."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Welche Stoffe erhöhen den Lithiumspiegel?",
+  "back": "NSAR, ACE-Hemmer, Sartane und Thiazide, weil die renale Ausscheidung sinkt."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Warum Blutbildkontrolle unter Clozapin?",
+  "back": "Risiko der Agranulozytose, in den ersten 18 Wochen wöchentlich zu kontrollieren."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Was ist das maligne neuroleptische Syndrom?",
+  "back": "Fieber, Rigor, Bewusstseinstrübung und CK-Erhöhung unter Antipsychotika, ein Notfall."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Besonderheit von Carbamazepin?",
+  "back": "Enzyminduktor mit Autoinduktion, senkt Spiegel von Kontrazeptiva und vielen anderen Arzneistoffen."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Risiko von Valproat in der Schwangerschaft?",
+  "back": "Stark teratogen mit Neuralrohrdefekten und Entwicklungsstörungen, Schwangerschaftsverhütungsprogramm."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Kinetik von Phenytoin?",
+  "back": "Sättigbar (Michaelis-Menten), kleine Dosissteigerungen können den Spiegel überproportional erhöhen."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Warum wird Lamotrigin langsam aufdosiert?",
+  "back": "Wegen des Risikos schwerer Hautreaktionen wie Stevens-Johnson-Syndrom."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Warum Reye-Syndrom und ASS bei Kindern?",
+  "back": "ASS bei viralen Infekten kann eine Enzephalopathie mit Leberverfettung auslösen."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Was ist ein Triple Whammy?",
+  "back": "Die Kombination NSAR, ACE-Hemmer oder Sartan und Diuretikum mit Risiko für akutes Nierenversagen."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Metformin und Niereninsuffizienz?",
+  "back": "Unter 30 ml/min kontraindiziert wegen Laktatazidose, bei 30 bis 45 ml/min Dosis reduzieren."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Cockcroft-Gault für Männer?",
+  "back": "(140 minus Alter) mal Gewicht in kg geteilt durch (72 mal Serumkreatinin in mg/dl), bei Frauen mal 0,85."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Wann erreicht ein Arzneistoff den Steady State?",
+  "back": "Nach etwa vier bis fünf Halbwertszeiten."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Wann wird ein Talspiegel abgenommen?",
+  "back": "Kurz vor der nächsten Dosis im Steady State."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Was ist die PRISCUS-Liste?",
+  "back": "Eine Liste potenziell inadäquater Medikation für ältere Menschen, etwa langwirksame Benzodiazepine und Amitriptylin."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Wie lange sind abschwellende Nasensprays anwendbar?",
+  "back": "Höchstens etwa 5 bis 7 Tage, sonst droht Rhinitis medicamentosa."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Wie lange wirkt Levonorgestrel als Pille danach, wie lange Ulipristal?",
+  "back": "Levonorgestrel bis 72 Stunden, Ulipristal bis 120 Stunden nach dem Geschlechtsverkehr."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Wie wird Alendronat eingenommen?",
+  "back": "Morgens nüchtern mit Leitungswasser, danach mindestens 30 Minuten aufrecht bleiben."
+ },
+ {
+  "domain": "zns_schmerz",
+  "front": "Wann wird Levothyroxin eingenommen?",
+  "back": "Morgens nüchtern, 30 bis 60 Minuten vor dem Frühstück."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Wie sind Augentropfen im Mehrdosenbehälter nach Anbruch haltbar?",
+  "back": "Meist etwa vier Wochen, falls die Packungsbeilage nichts anderes angibt."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Wer nimmt Meldungen unerwünschter Arzneimittelwirkungen aus der Apotheke entgegen?",
+  "back": "Die Arzneimittelkommission der Deutschen Apotheker (AMK), außerdem BfArM und PEI."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Was bedeutet das schwarze Dreieck?",
+  "back": "Zusätzliche Überwachung des Arzneimittels, Verdachtsfälle sollen besonders gemeldet werden."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Was ist ein Medikationsplan?",
+  "back": "Eine Liste mit Wirkstoff, Stärke, Form, Dosierung und Einnahmegrund für Patienten mit mindestens drei Dauerarzneimitteln."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Wann wird Folsäure bei Kinderwunsch begonnen?",
+  "back": "Mindestens vier Wochen vor der Empfängnis, 400 µg täglich bis zum Ende des ersten Trimenons."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Welches Schmerzmittel ist in der Schwangerschaft erste Wahl?",
+  "back": "Paracetamol in niedrigster wirksamer Dosis und kurzer Dauer."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Warum sind ACE-Hemmer in der Schwangerschaft problematisch?",
+  "back": "Fetotoxisch im zweiten und dritten Trimenon, Gefahr von Oligohydramnion und Nierenversagen."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Warum sind Tetracycline in der Stillzeit ungeeignet?",
+  "back": "Einlagerung in Knochen und Zähne des Kindes, Verfärbungen und Wachstumsstörungen."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Worauf wird beim Spacer geachtet?",
+  "back": "Langsam tief einatmen, Atem kurz anhalten, Spacer nicht trocken reiben, mit Spülmittelwasser reinigen und lufttrocknen."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Warum sollen Retardtabletten nicht zerkleinert werden?",
+  "back": "Die Retardierung geht verloren, der Wirkstoff wird auf einmal freigesetzt (Dose Dumping)."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Was ist Rhinitis medicamentosa?",
+  "back": "Schleimhautschwellung durch Gewöhnung an abschwellende Nasentropfen bei zu langer Anwendung."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Alarmzeichen bei Sodbrennen?",
+  "back": "Schluckbeschwerden, Gewichtsverlust, Bluterbrechen, Teerstuhl, Beginn im höheren Alter."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Was gehört in die Beratung zu Durchfall bei Kleinkindern?",
+  "back": "Orale Rehydratationslösung, Loperamid ist unter zwei Jahren kontraindiziert, ärztliche Abklärung bei Warnzeichen."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Wie wird Nitroglycerin-Spray angewendet?",
+  "back": "Sitzend, nicht schütteln, bei anhaltendem Brustschmerz den Notruf wählen."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Wie wird Insulin gelagert?",
+  "back": "Ungeöffnet im Kühlschrank bei 2 bis 8 Grad, in Gebrauch bei Raumtemperatur für die angegebene Zeit, nie einfrieren."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Warum Calcium und Levothyroxin trennen?",
+  "back": "Calcium bindet Levothyroxin im Darm und mindert die Resorption."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Was bewirkt Johanniskraut pharmakologisch?",
+  "back": "Induktion von CYP3A4 und P-Glykoprotein und serotonerge Wirkung, daher viele Wechselwirkungen."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Was ist die erweiterte Medikationsberatung?",
+  "back": "Eine pharmazeutische Dienstleistung der Apotheke bei Polymedikation mit Analyse der Arzneimittel."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Wann sollten Schmerzmittel in der Selbstmedikation ärztlich überprüft werden?",
+  "back": "Bei Anwendung über wenige Tage hinaus, Verschlechterung oder neurologischen Ausfällen."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Was kennzeichnet Medikamentenübergebrauch-Kopfschmerz?",
+  "back": "Kopfschmerz an mindestens 15 Tagen im Monat bei Einnahme von Schmerzmitteln an 10 oder mehr Tagen (Kombinationspräparate)."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Was ist FORTA?",
+  "back": "Eine Bewertung von Arzneimitteln für Ältere nach Eignung (Klassen A bis D), berücksichtigt auch Unterversorgung."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Wie wird die Körperoberfläche nach Mosteller berechnet?",
+  "back": "Wurzel aus (Größe in cm mal Gewicht in kg geteilt durch 3600)."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Welchen Zielbereich hat Digoxin bei Herzinsuffizienz?",
+  "back": "Etwa 0,5 bis 0,9 ng/ml, Probe frühestens 6 bis 8 Stunden nach Einnahme."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Wie wird Adhärenz verbessert?",
+  "back": "Nutzen erklären, Ziele des Patienten einbeziehen, Schema vereinfachen, Erinnerungshilfen nutzen."
+ },
+ {
+  "domain": "klinische_pharmazie",
+  "front": "Warum wird ein Antibiotikum nicht vorzeitig abgesetzt?",
+  "back": "Rückfälle und Resistenzen drohen, daher wie verordnet zu Ende nehmen."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Spezifische Drehung nach Ph. Eur.",
+  "back": "[alpha] = 100 x alpha / (l x c), mit l in dm und c in g/100 mL."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Lambert-Beer-Gesetz",
+  "back": "A = epsilon x c x d. Die Absorbanz ist proportional zur Konzentration und zur Schichtdicke."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Retentionsfaktor k'",
+  "back": "k' = (tR - t0) / t0."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Trennfaktor alpha in der HPLC",
+  "back": "alpha = k2' / k1'. Er beschreibt die Selektivität der Trennung."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Wann gilt eine Basislinientrennung?",
+  "back": "Bei einer Auflösung R von mindestens 1,5."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Rf-Wert",
+  "back": "Laufstrecke der Substanz geteilt durch die Laufstrecke der Fließmittelfront, Wert zwischen 0 und 1."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Henderson-Hasselbalch-Gleichung",
+  "back": "pH = pKs + log (c(Base) / c(Säure)). Bei pH = pKs liegen beide Formen zu 50 Prozent vor."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Wie viele Stereoisomere sind bei n Stereozentren höchstens möglich?",
+  "back": "2 hoch n."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Was ist ein Racemat?",
+  "back": "Ein 1:1-Gemisch beider Enantiomere, optisch inaktiv."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Esomeprazol",
+  "back": "Das reine S-Enantiomer von Omeprazol."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Beta-Lactam-Ring",
+  "back": "Viergliedriger Ring der Penicilline, der die Zellwandsynthese hemmt und durch Beta-Lactamasen gespalten wird."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Sulfonamide: Wirkprinzip",
+  "back": "Strukturanaloga der p-Aminobenzoesäure, hemmen kompetitiv die Dihydropteroat-Synthase."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Prodrug Enalapril",
+  "back": "Ethylester, der im Körper zum wirksamen Enalaprilat hydrolysiert wird."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Was ist die Sulfatasche?",
+  "back": "Der anorganische Rückstand nach Veraschung mit Schwefelsäure."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Karl-Fischer-Titration",
+  "back": "Spezifische Wasserbestimmung mit Iod und Schwefeldioxid."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "IR-Bande der C=O-Gruppe",
+  "back": "Starke Valenzschwingung bei etwa 1700 cm^-1."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Bathochrome Verschiebung",
+  "back": "Verschiebung des UV-Maximums zu längeren Wellenlängen, etwa durch mehr konjugierte Doppelbindungen."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Hydrolyse von Acetylsalicylsäure",
+  "back": "Es entstehen Salicylsäure und Essigsäure, erkennbar am Essiggeruch."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Lipinski-Regel",
+  "back": "Molmasse unter 500, logP unter 5, höchstens 5 H-Donoren und 10 H-Akzeptoren als Hinweis auf gute orale Resorption."
+ },
+ {
+  "domain": "pharm_chemie_analytik",
+  "front": "Nachweisgrenze und Bestimmungsgrenze",
+  "back": "LOD etwa S/N = 3 zu 1, LOQ etwa S/N = 10 zu 1."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Cardenolide",
+  "back": "Herzglykoside mit Fünfring-Lacton, zum Beispiel Digoxin und Digitoxin."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Bufadienolide",
+  "back": "Herzglykoside mit Sechsring-Lacton, zum Beispiel aus Meerzwiebel."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Wirkung der Herzglykoside",
+  "back": "Hemmung der Na+/K+-ATPase, mehr Calcium in der Zelle, positiv inotrop."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Anthranoide",
+  "back": "Laxierende Glykoside aus Senna, Rhabarber, Aloe, Faulbaum, Wirkeintritt 6 bis 12 Stunden."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Pfefferminzöl",
+  "back": "Enthält Menthol, spasmolytisch, bei Kleinkindern nicht im Gesicht anwenden."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Chamazulen",
+  "back": "Blauer Inhaltsstoff im Kamillenöl, entsteht beim Destillieren aus Matricin."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Cineol",
+  "back": "Hauptstoff des Eukalyptusöls, sekretolytisch."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Hyperforin",
+  "back": "Johanniskraut: induziert CYP3A4 und P-Glykoprotein, senkt Spiegel vieler Arzneimittel."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Hypericin",
+  "back": "Johanniskraut: Photosensibilisierung."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Silymarin",
+  "back": "Flavonolignan der Mariendistel, bei toxischen Leberschäden."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Glycyrrhizin",
+  "back": "Süßholz: Pseudohyperaldosteronismus mit Hypokaliämie."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Aescin",
+  "back": "Triterpensaponin der Rosskastanie, bei venöser Insuffizienz."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Pyrrolizidinalkaloide",
+  "back": "Hepatotoxische und kanzerogene Stoffe in Huflattich, Beinwell und Pestwurz."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Aristolochiasäure",
+  "back": "Nephrotoxisch und kanzerogen, Osterluzei, Anwendung verboten."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Vinca-Alkaloide",
+  "back": "Vincristin und Vinblastin aus Catharanthus roseus, hemmen die Tubulin-Polymerisation."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Taxane",
+  "back": "Aus Eibe, stabilisieren Mikrotubuli."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Droge-Extrakt-Verhältnis",
+  "back": "Zahl, wie viele Teile Droge ein Teil Extrakt ergeben, zum Beispiel 5:1."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Potenz D",
+  "back": "Dezimale Verdünnung, D4 entspricht viermal 1:10."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "Lebendimpfstoffe",
+  "back": "Attenuierte Erreger, zum Beispiel MMR und Varizellen, kontraindiziert bei Schwangerschaft und Immunsuppression."
+ },
+ {
+  "domain": "pharmakognosie_biologie",
+  "front": "INN-Endungen für Antikörper",
+  "back": "-ximab chimär, -zumab humanisiert, -umab human, -cept Fusionsprotein."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Paracetamolvergiftung: Antidot",
+  "back": "Acetylcystein, füllt Glutathion auf."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Toxischer Paracetamol-Metabolit",
+  "back": "NAPQI, wird normalerweise durch Glutathion entgiftet."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Opioidvergiftung: Antidot und Trias",
+  "back": "Naloxon, Trias aus Miosis, Atemdepression und Koma."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Benzodiazepinvergiftung: Antidot",
+  "back": "Flumazenil, Vorsicht wegen Krampfgefahr bei Langzeitgabe oder gemischter Intoxikation."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Digoxinvergiftung: Antidot",
+  "back": "Digitalis-Antitoxin, Fab-Fragmente."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Methanol und Ethylenglykol: Therapie",
+  "back": "Fomepizol oder Ethanol hemmen die Alkoholdehydrogenase, bei Azidose Dialyse."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Kohlenmonoxid: Therapie",
+  "back": "Hochdosierter Sauerstoff, bei schwerer Vergiftung hyperbare Therapie."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Cyanidvergiftung: Antidot",
+  "back": "Hydroxocobalamin, alternativ Natriumthiosulfat."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Organophosphate: Therapie",
+  "back": "Atropin und ein Oxim wie Obidoxim."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Heparin-Antidot",
+  "back": "Protamin."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Cumarin-Antidot",
+  "back": "Vitamin K, bei schwerer Blutung zusätzlich PPSB."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Dabigatran-Antidot",
+  "back": "Idarucizumab."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Methämoglobinämie: Antidot",
+  "back": "Methylenblau, bei G6PD-Mangel nicht einsetzen."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Salicylatvergiftung: Elimination",
+  "back": "Urinalkalisierung mit Natriumhydrogencarbonat."
+ },
+ {
+  "domain": "toxikologie",
+  "front": "Giftnotruf Berlin und Brandenburg",
+  "back": "Telefon 030 19240, rund um die Uhr erreichbar."
+ }
+]
